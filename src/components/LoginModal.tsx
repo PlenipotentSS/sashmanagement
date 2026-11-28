@@ -13,6 +13,11 @@ const services: Service[] = [
     href: 'https://services.sweetashome.co/login',
   },
   {
+    name: 'Real Estate',
+    description: 'Property portfolio portal',
+    href: 'https://properties.sweetashome.co/',
+  },
+  {
     name: 'Property Management',
     description: 'Owner & resident portal',
   },
