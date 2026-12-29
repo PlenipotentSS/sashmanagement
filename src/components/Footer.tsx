@@ -47,7 +47,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <span>© {year} Sweet As Home. All rights reserved.</span>
+          <span>© {year} Sweet As Home. All rights reserved. v{import.meta.env.VITE_APP_VERSION || 'dev'}</span>
           <span>sweetashome.co</span>
         </div>
       </div>
